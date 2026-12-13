@@ -2,12 +2,14 @@
 
 Hold a key, speak, release. Your words are typed into the app you are using. Windows 10 or 11, 64-bit. Speech recognition runs on your PC. Your voice never leaves it.
 
+**Download: [Releases](https://github.com/ausiskarn/ausis-voice-typing/releases/latest)**
+
 Made by Aashish. Follow: https://www.instagram.com/ausiskumar/ · Feedback or review: https://ig.me/m/ausiskumar
 
 ## Install
 
-1. Open the **Latest release** of this repo.
-2. Download `Voice Typing_x.y.z_x64-setup.exe` and run it.
+1. Open the [Latest release](https://github.com/ausiskarn/ausis-voice-typing/releases/latest) of this repo.
+2. Under **Assets**, download `Voice-Typing_x.y.z_x64-setup.exe` and run it.
 3. Windows SmartScreen may show "Windows protected your PC". The app is new and not yet widely downloaded. Click **More info**, then **Run anyway**.
 
 ## First start
